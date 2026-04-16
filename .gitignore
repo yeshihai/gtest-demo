@@ -1,0 +1,8 @@
+build/
+coverage_html/
+coverage.info
+coverage_filtered.info
+test_results.xml
+*.o
+*.a
+.sonar/
